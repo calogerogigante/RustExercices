@@ -30,7 +30,7 @@ cargo run --bin p0001_bonjour
 | N° | Question | Solution |
 |----|----------|----------|
 | 1 | Afficher simplement une chaîne de caractères. | [p0001_bonjour](src/bin/p0001_bonjour) |
-| 2 | Afficher une variable dans un texte. | [p0001_bonjour](src/bin/p0001_bonjour) |
+| 2 | Afficher une variable dans un texte. | [p0002_variable_dans_texte](src/bin/p0002_variable_dans_texte) |
 
 ---
 
