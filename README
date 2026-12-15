@@ -1,6 +1,0 @@
-# Rust - Mes exercices
-
-Collection de petits programmes pour apprendre Rust.
-Pour lancer un programme, faire :
-cargo run --bin <nom>
-
