@@ -27,12 +27,13 @@ cargo run --bin p0001_bonjour
 
 ## Les questions
 
-| N° | Question | Solution |
+| N° | Question : comment... | Solution |
 |----|----------|----------|
 | 1 | Afficher simplement une chaîne de caractères. | [p0001_bonjour](src/bin/p0001_bonjour) |
 | 2 | Afficher une variable dans un texte. | [p0002_variable_dans_texte](src/bin/p0002_variable_dans_texte) |
 | 3 | Modifier et incrémenter une variable. | [p0003_incrementer_une_variable](src/bin/p0003_incrementer_une_variable) |
 | 4 | Afficher les principaux types de variables. | [p0004_types_principaux_variables](src/bin/p0004_types_principaux_variables) |
+| 5 | Utiliser simplement une boucle For. | [p0005_utiliser_boucle_for](src/bin/p0005_utiliser_boucle_for) |
 
 ---
 
